@@ -49,6 +49,8 @@
   "sodium.options.use_block_face_culling.tooltip": "Yoqilsa, faqat kameraga qaragan blok yuzalari aks ettiriladi. Bu jarayonning boşidayoq ortiqça blok yuzalarini çiqarib taşlab, vizualizatsiya tezligini oşiradi. Ba'zi resurs töplamlarida muammolar tuğilişi mumkin, agar bloklarda teşiklar körsangiz, buni öçirib köring.",
   "sodium.options.use_fog_occlusion.name": "Çanklarni tuman bilan çegaralaş",
   "sodium.options.use_fog_occlusion.tooltip": "Yoqilsa, tuman effekti bilan töliq berkitilgan çanklar aks ettirilmaydi, bu performansni oşirişga yordam beradi. Tuman qalin bölganida (masalan, suv ostida) bu köproq foyda beradi, lekin ba'zida osmon va tuman örtasida vizual xatoliklarga olib kelişi mumkin.",
+  "sodium.options.use_spherical_render_fog.name": "Sferik tumandan foydalaniş",
+  "sodium.options.use_spherical_render_fog.tooltip": "Agar yoqilgan bölsa, render masofasidagi tuman öyinçi atrofida silindr şaklida emas, balki sfera şaklida körsatiladi. Bu render qilinişi kerak bölgan çanklar sonini kamaytiriş orqali performansni oşirişi mumkin, ammo dunyo çetining körinişini özgartiradi.",
   "sodium.options.use_entity_culling.name": "Körinmaydigan jismlar",
   "sodium.options.use_entity_culling.tooltip": "Yoqilsa, kamera köriş maydonida bölsa-da, körinadigan çank içida bölmagan ob'yektlar aks ettirişda taşlab ketiladi. Bu optimallaştiriş mavjud ma'lumotlardan foydalanadi va ortiqça yuklama yaratmaydi.",
   "sodium.options.animate_only_visible_textures.name": "Faqat körinarli teksturalarni animatsiya qiliş",
