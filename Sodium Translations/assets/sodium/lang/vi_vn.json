@@ -49,6 +49,8 @@
   "sodium.options.use_block_face_culling.tooltip": "Nếu được bật, chỉ có các mặt của khối hướng về góc nhìn mới được kết xuất. Điều này có thể loại bỏ một số lượng lớn các mặt khối từ rất sớm trong quá trình kết xuất, giúp cải thiện đáng kể hiệu suất kết xuất. Một số gói tài nguyên có thể có vấn đề với phần tùy chọn này, hãy thử tắt tùy chọn này nếu như bạn thấy lỗ hỏng trong các khối.",
   "sodium.options.use_fog_occlusion.name": "Sử dụng Loại trừ đoạn khúc thông qua sương mù",
   "sodium.options.use_fog_occlusion.tooltip": "Nếu được bật, các khối được xác định là bị ẩn hoàn toàn bởi hiệu ứng sương mù sẽ không được hiển thị, giúp cải thiện hiệu suất. Sự cải thiện có thể tốt hơn khi hiệu ứng sương mù dày đặc hơn (chẳng hạn như khi ở dưới nước), nhưng nó có thể gây ra các tạo tác hình ảnh không mong muốn giữa bầu trời và sương mù trong một số trường hợp.",
+  "sodium.options.use_spherical_render_fog.name": "Sử dụng Kết xuất Sương mù Dạng cầu",
+  "sodium.options.use_spherical_render_fog.tooltip": "Nếu được bật, sương mù sẽ được kết xuất theo dạng một khối cầu bao quanh người chơi, thay vì là khối trụ. Việc này giúp cải thiện hiệu năng do số lượng đoạn khúc cần được kết xuất giảm đi, nhưng phần rìa tầm nhìn sẽ bị thay đổi.",
   "sodium.options.use_entity_culling.name": "Sử dụng Lựa chọn Thực thể để kết xuất",
   "sodium.options.use_entity_culling.tooltip": "Nếu được bật, những thực thể được xác định là nằm trong đoạn khúc mà không nằm trong góc nhìn sẽ được bỏ qua trong quá trình kết xuất. Sự tối ưu hóa này sử dụng dữ liệu hiển thị tồn tại trong đoạn khúc được kết xuất và không thêm lên đầu.",
   "sodium.options.animate_only_visible_textures.name": "Chỉ hoạt ảnh hóa những kết cấu đang hiển thị",
