@@ -1,1 +1,10 @@
-{}
+{
+  "modmenu.summaryTranslation.sodium": "Minecraft üçün ən sürətli və ən uyğun render optimallaşdırma modudur.",
+  "modmenu.descriptionTranslation.sodium": "Sodium, Minecraft üçün güclü bir render mühərrikidir, o kadr sürətini və mikro-sıçrayışları xeyli yaxşılaşdırır, eyni zamanda bir çox qrafik problemi həll edir.",
+  "sodium.resource_pack.unofficial": "§7Sodyum üçün qeyri-rəsmi tərcümələr§r",
+  "sodium.option_impact.varies": "Fərqlənir",
+  "sodium.options.pages.performance": "İcra",
+  "sodium.options.pages.advanced": "Gelişmiş",
+  "sodium.options.simulation_distance.tooltip": "Simulyasiya məsafəsi relyef və obyektlərin nə qədər uzaqda yüklənib işlədiləcəyini idarə edir. Daha qısa məsafələr daxili serverin yükünü azalda və kadr sürətini yaxşılaşdıra bilər.",
+  "sodium.options.fullscreen_mode.off": "Söndürülüb"
+}
