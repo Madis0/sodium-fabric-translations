@@ -49,6 +49,8 @@
   "sodium.options.use_block_face_culling.tooltip": "Dacă este activată, doar fețele blocurilor care sunt cu fața la cameră vor fi depuse pentru încărcare. Asta poate elimina un număr mare de fețe de blocuri devreme în procesul de încărcare, îmbunătățind semnificativ performanța încărcării. Unele pachete de resurse pot întâmpina probleme cu această opțiune, așadar dezactivați-o dacă întâlniți găuri în blocuri.",
   "sodium.options.use_fog_occlusion.name": "Utilizează ocluziunea ceții",
   "sodium.options.use_fog_occlusion.tooltip": "Dacă este activată, chunk-urile care sunt determinate ca în totalitate ascunse de efectele de ceață nu vor fi încărcare, îmbunătățind performanța. Îmbunătățirile pot fi drastice când efectele de ceață sunt mai intense (precum sub abă), dar poate provoca artefacte vizuale nedorite între cer și ceață în unele scenarii.",
+  "sodium.options.use_spherical_render_fog.name": "Utilizează ceață sferică de randare",
+  "sodium.options.use_spherical_render_fog.tooltip": "Dacă această opțiune este activată, ceața distanței vizuale va fi calculată ca o sferă în jurul jucătorului, nu ca un cilindru. Acest lucru poate îmbunătăți performanța prin reducerea numărului de segmente care trebuie redate, dar va modifica aspectul marginii lumii.",
   "sodium.options.use_entity_culling.name": "Utilizează eliminarea entităților",
   "sodium.options.use_entity_culling.tooltip": "Dacă este activată, entități care se află în fereastra de vizualizare a camerei, dar nu într-un chunk vizibil, vor fi omise în timpul încărcării. Această optimizare utilizează datele de vizibilitate care există deja pentru încărcarea chunk-urilor și nu adaugă suprasolicitare.",
   "sodium.options.animate_only_visible_textures.name": "Animează doar texturile vizibile",
