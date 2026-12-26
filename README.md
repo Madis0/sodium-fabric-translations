@@ -25,6 +25,21 @@ Please note that new versions will be created **every Saturday if there are chan
 
 For more information on using Crowdin, please see their "[Intro For Volunteer Translators](https://support.crowdin.com/for-volunteer-translators/)" support page.
 
+## Testing
+
+1. Select your language on Crowdin
+2. Select `Translate All`
+3. Click `≡` on the left, then `Download`. You'll get a file in the format _language\_code.json_.
+4. Run Minecraft with latest [Sodium](https://modrinth.com/mod/sodium/versions) and [latest resource pack](https://modrinth.com/resourcepack/translations-for-sodium/versions)
+5. Go to `Options...` → `Resource Packs...` → `Open Pack Folder`
+6. Open `SodiumTranslations.zip` → `assets` → `sodium` → `lang`
+   * On macOS, opening the ZIP will create a new folder, so open that one.
+7. Drag the file you downloaded into the archive
+   * On macOS, activate the `SodiumTranslations` (without .zip) resource pack.
+8. Hold down `F3` and press `T` to reload resource pack contents
+9. Press `Esc` → `Video Settings...`. Look around and make sure everything looks correct.
+10. If not, change the translation on Crowdin and repeat from step 3.
+
 ## FAQ
 
 ### Can I include this in my CurseForge/Modrinth/packwiz/whatever modpack?
