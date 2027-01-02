@@ -49,6 +49,8 @@
   "sodium.options.use_block_face_culling.tooltip": "Om aktiverat kommer endast de sidor av block som visas mot kameran att skickas för rendering. Detta kan eliminera ett stort antal blocksidor mycket tidigt i renderingsprocessen, vilket betydligt förbättrar renderingsprestanda. Vissa resurspaket kan ha problem med den här inställningen, så prova att inaktivera den om du ser hål i block.",
   "sodium.options.use_fog_occlusion.name": "Aktivera dimövertäckning",
   "sodium.options.use_fog_occlusion.tooltip": "Om detta aktiveras renderas inte datablock som anses helt täckta av dimmeffekter, vilket förbättrar prestandan. I situationer med kraftigare dimmeffekter kan förbättringen bli mycket större (till exempel under vattnet), men det kan i vissa fall ge störande grafikfel mellan dimman och himlen.",
+  "sodium.options.use_spherical_render_fog.name": "Använd sfärisk renderingsdimma",
+  "sodium.options.use_spherical_render_fog.tooltip": "Om påslaget kommer renderingsavståndet beräknas som en sfär runt spelaren, i stället för en cylinder. Detta kan förbättra prestandan genom att minska antalet chunks som behöver ritas, men det kommer att ändra på världskantens utseende.",
   "sodium.options.use_entity_culling.name": "Använd objektgallring",
   "sodium.options.use_entity_culling.tooltip": "Om aktiverat kommer objekt som är inom kamerans synfält, men inte inuti ett synligt datablock, att hoppas över under rendering. Denna optimering använder den synlighetsdata som redan finns för datablocks-rendering och medför ingen extra belastning.",
   "sodium.options.animate_only_visible_textures.name": "Animera endast synliga texturer",
